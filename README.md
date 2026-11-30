@@ -1,8 +1,8 @@
 ### Olá, me chamo Victor e sou um desenvolvedor Full Stack 👋
 
 - 🔭 Atualmente procuro emprego na área de desenvolvimento de softwares.
-- 🌱 No momento estou estudando React/ReactNative.
-- 👯 Pretendo colaborar futuramente em projetos de jogos.
+- 🌱 No momento estou estudando Física na UFBA
+- 👯 Pretendo colaborar futuramente em projetos de jogos e projetos de computação quântica.
 - 📫 E-mail para contato: victorgsmdev@gmail.com / victorseibert23@gmail.com
 <div display:flex>
 <img src="https://skillicons.dev/icons?i=javascript" alt="javascript" width="40" height="40"/>
